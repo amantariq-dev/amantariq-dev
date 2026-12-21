@@ -1,11 +1,10 @@
-<!-- ==================== HEADER BANNER ==================== -->
 <p align="center">
   <img src="banner.png" width="100%" alt="Aman Tariq | Software Engineering Student & AI/ML Enthusiast" />
 </p>
 
 <h1 align="center">Hi, I'm Aman Tariq 👋</h1>
-<h3 align="center">Software Engineering Student · Full-Stack Developer · AI/ML Enthusiast</h3>
-<p align="center">Turning ideas into practical web applications and intelligent AI systems.</p>
+<h3 align="center">Full-Stack Developer & Applied AI Engineer</h3>
+<p align="center">Building scalable web applications and intelligent AI systems powered by LLMs, RAG, and AI Agents.</p>
 
 <p align="center">
   <a href="https://github.com/amantariq-dev">
@@ -23,12 +22,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **BS Software Engineering** student at the **University of Azad Jammu & Kashmir (UAJK), Pakistan**, focused on building scalable **Full-Stack Web Applications** and applied **AI systems** powered by Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents.
+I'm a **BS Software Engineering** student at the **University of Azad Jammu & Kashmir (UAJK), Pakistan (2023–2027)** with a **3.64 / 4.00 CGPA**. My core focus sits at the intersection of **Full-Stack Web Development** and **Applied Artificial Intelligence**—designing responsive, database-driven applications alongside practical LLM, RAG, and agentic workflows.
 
-- 🎓 **Education:** BS Software Engineering, UAJK (2023–2027) · **CGPA: 3.64 / 4.00**
-- 💻 **Core Focus:** Full-Stack Web Development & RESTful APIs
-- 🤖 **AI Interests:** LLMs, RAG Pipelines, AI Agents & Workflow Automation
-- 🤝 **Open to:** Collaborations, internships, and impactful software projects
+- 💻 **Full-Stack Engineering:** React, Next.js, Node.js, Laravel, REST APIs & SQL
+- 🤖 **Applied AI:** LLMs, Retrieval-Augmented Generation (RAG), AI Agents & Automation
+- 🤝 **Open to:** Collaborations, internships, and production-focused software projects
 
 ---
 
@@ -38,23 +36,27 @@ I'm a **BS Software Engineering** student at the **University of Azad Jammu & Ka
   <tr>
     <td align="center" width="260">
       <b>Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql" height="32" alt="Languages" />
+      <img src="https://skillicons.dev/icons?i=html,css,js,php,python" height="32" alt="Languages" />
     </td>
     <td align="center" width="260">
       <b>Frontend</b><br><br>
       <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" height="32" alt="Frontend" />
     </td>
     <td align="center" width="260">
-      <b>Backend & Databases</b><br><br>
-      <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,mongodb,wordpress" height="32" alt="Backend & Databases" />
+      <b>Backend</b><br><br>
+      <img src="https://skillicons.dev/icons?i=laravel,nodejs,express" height="32" alt="Backend" />
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
-      <b>AI & Intelligent Technologies</b><br><br>
-      <code>Machine Learning</code> · <code>Deep Learning</code> · <code>NLP</code> · <code>Computer Vision</code> · <code>LLMs</code> · <code>RAG</code> · <code>AI Agents</code> · <code>Prompt Engineering</code>
+    <td align="center" width="260">
+      <b>Databases & CMS</b><br><br>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,wordpress" height="32" alt="Databases and CMS" />
     </td>
-    <td align="center">
+    <td align="center" width="260">
+      <b>AI & Intelligent Tech</b><br><br>
+      <code>LLMs</code> · <code>RAG</code> · <code>AI Agents</code> · <code>NLP</code> · <code>ML/DL</code> · <code>CV</code>
+    </td>
+    <td align="center" width="260">
       <b>Tools</b><br><br>
       <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" height="32" alt="Tools" />
     </td>
@@ -63,12 +65,26 @@ I'm a **BS Software Engineering** student at the **University of Azad Jammu & Ka
 
 ---
 
+## 🚀 Featured Projects
+
+> *Updating as production projects ship. Each repository includes setup docs, clean commits, and a live demo where applicable.*
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Project 1 (Coming Soon)** | Full-stack web app or RAG document assistant | React · FastAPI · SQL | `Repo` · `Demo` |
+| **Project 2 (Coming Soon)** | AI-powered workflow or agentic automation tool | Python · LLMs · RAG | `Repo` · `Demo` |
+
+---
+
 ## 💼 Experience
 
+**Current**
 - **Intern — Administration, Networking & Web Development** | *IT Excellence Center*
-  Gaining hands-on experience in web development, networking, and technical operations.
+  Supporting web development, networking, and day-to-day technical operations.
+
+**Completed**
 - **Web Development Intern** | *Information Technology Board AJK* · *Summer 2025*
-  Completed a two-month internship focused on practical web and software development.
+  Two-month internship focused on practical web and software development.
 
 ---
 
@@ -79,18 +95,8 @@ I'm a **BS Software Engineering** student at the **University of Azad Jammu & Ka
 | **RAG Engineering** | Beyond Tahir | Oct 2026 |
 | **AI Agents & Automation for Beginners** | Beyond Tahir | Oct 2026 |
 | **Generative AI Internship** | NUEXUS | Oct–Dec 2025 |
-| **Web Development Internship** | Information Technology Board AJK | Summer 2025 |
-| **Full-Stack Web Development Training** | IT Excellence Center | — |
-| **AI/ML Engineering Course** | IT Excellence Center | — |
-
----
-
-## 🚀 What I Enjoy Building
-
-- **Intelligent Document Systems:** Extracting, processing, and querying knowledge using RAG.
-- **AI-Powered Assistants:** Context-aware tools backed by reliable data sources.
-- **Agentic Automation:** Multi-step AI workflows that automate real tasks.
-- **Full-Stack Web Apps:** Clean interfaces integrated with structured backend APIs and databases.
+| **Full-Stack Web Development Training** | IT Excellence Center | Completed |
+| **AI/ML Engineering Course** | IT Excellence Center | Completed |
 
 ---
 
