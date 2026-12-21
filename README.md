@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Aman Tariq | Software Engineering Student & AI/ML Enthusiast" />
+  <img src="banner 2.png" width="100%" alt="Aman Tariq | Software Engineering Student & AI/ML Enthusiast" />
 </p>
 
 <h1 align="center">Hi, I'm Aman Tariq 👋</h1>
