@@ -1,52 +1,52 @@
 <div align="center">
 
-# Aman Tariq
+<!-- Optional: Baad mein Canva se apna custom banner bana kar yahan image link lagayein -->
+# Hi there 👋, I'm Aman Tariq
 
-**Full-Stack & AI Engineer**  
-Building scalable web applications, resilient APIs, and applied LLM systems.
+**Full-Stack & AI Engineer** · Building web applications, APIs, and applied LLM workflows
 
 [![GitHub](https://img.shields.io/badge/GitHub-amantariq--dev-181717?style=flat-square&logo=github)](https://github.com/amantariq-dev)
 [![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-0A66C2?style=flat-square)](#)
-[![Open to](https://img.shields.io/badge/Open%20to-Collaborate%20%26%20Build-2EA043?style=flat-square)](#)
 
 </div>
 
 ---
 
-### About
-
-Software engineer focused on turning complex workflows into clean, reliable products—combining modern React/Next.js frontends, typed Python APIs, and practical AI/RAG pipelines.
-
----
-
-### Technical Stack
-
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Frontend** | React · Next.js · TypeScript · Tailwind CSS · HTML5 · CSS3 |
-| **Backend** | Python · FastAPI · Node.js · REST APIs · SQL |
-| **AI / ML** | LLM Integration · RAG · Vector Databases · Agentic Workflows |
-| **Dev & Design** | Cursor · VS Code · Git · GitHub · Docker · Vercel · Figma |
+- 🔭 **I’m currently working on:** Full-stack web apps with Next.js & FastAPI
+- 🌱 **I’m currently learning:** Advanced RAG pipelines & scalable API architecture
+- 🤝 **I’m looking to collaborate on:** Open-source AI tools & web products
+- 💬 **Ask me about:** React, Next.js, Python, FastAPI, and UI/UX
+- 📫 **How to reach me:** [github.com/amantariq-dev](https://github.com/amantariq-dev)
 
 ---
 
-### Engineering Standards
+<h2 align="center">🛠️ Tech Stack & Skills</h2>
 
-- **Architecture:** Clean separation of concerns, modular components, and predictable API contracts.
-- **Shipping:** Incremental commits, proper `.gitignore` hygiene, and reproducible local setups.
-- **Documentation:** Clear, concise READMEs with setup instructions and live demos.
-
----
-
-### Currently Building
-
-- **Full-Stack Web Apps** with Next.js + FastAPI
-- **Applied AI Tools** focusing on grounded Q&A and document workflows
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <b>Frontend Development</b><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" height="32" />
+    </td>
+    <td align="center" width="220">
+      <b>Backend & APIs</b><br><br>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs" height="32" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <b>AI & Emerging Tech</b><br><br>
+      <code>LLMs</code> · <code>RAG</code> · <code>Agents</code> · <code>Vector DBs</code>
+    </td>
+    <td align="center" width="220">
+      <b>Tools & Deployment</b><br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,figma" height="32" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 <div align="center">
-
-<sub>Reach out via <a href="https://github.com/amantariq-dev">GitHub</a> · Always shipping, always learning.</sub>
-
+  <sub>Focused on clean architecture, consistent shipping, and practical engineering.</sub>
 </div>
